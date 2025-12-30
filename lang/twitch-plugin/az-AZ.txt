@@ -1,0 +1,36 @@
+//
+//                Tərcümə Edilən Proqram : PlayClaw3
+//                Tərcümə Edən Şirkət: Azera Oyunlar Korporasiyası
+//                Tərcüməçi: Miryusif Rəhimov
+//                Elektron Poçt: miryusifrahimov@gmail.com & aok@gmail.com
+//                Veb Sayt: www.aok.az & www.eleqant.az
+//                Youtube Kanalı: www.youtube.com/aok.az & www.youtube.com/eleqant.az
+//                Facebook Səhifəsi: www.fb.com/aok.az & www.fb.com/eleqant.az
+//
+//                PlayClaw3 proqramı Azera Proqramlar Korporasiyası'nın 
+//                yaradıcısı Miryusif Rəhimov tərəfindən Azərbaycan Dili'nə tərcümə 
+//                edilmişdir. 
+//
+//                Bütün hüqüqlar qorunmuşdur...
+//
+
+
+
+/////// Twitch söhbət örtük tənzimləmələri
+
+
+
+TWITCH_CHAT_OVERLAY			Twitch Söhbət
+TWITCH_CHAT_OVERLAY_TITLE		Twitch Söhbət örtük tənzimləmələri
+TWITCH_CHAT_RENDER_OPTIONS		Çizim seçimləri
+TWITCH_CHAT_FONT			Şrift
+TWITCH_CHAT_TEXT_OUTLINE		Mətn konturu
+
+TWITCH_CHAT_NICK_NAME			Twitch istifadəçi adı
+TWITCH_CHAT_PASSWORD			Twitch avtorizasiyası
+TWITCH_CHAT_GET_PASSWORD		Avtorizasiya əldə et
+TWITCH_CHAT_CHANNEL_NAME		Kanal ilə qoşul
+TWITCH_CONNECT				Qoşul
+TWITCH_RANDOM_COLORS			Təsadüfi ləqəb rəngləri
+
+TWITCH_PRINT_DEBUG			Twitch paketlərini jurnal faylına yaz

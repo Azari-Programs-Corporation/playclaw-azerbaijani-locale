@@ -1,0 +1,10 @@
+WEBCAM_OVERLAY				Vebkamera
+
+WEBCAM_OVERLAY_OPTIONS_DIALOG		Vebkamera örtük tənzimləmələri
+WEBCAM_SOURCE				Mənbə cihazı
+WEBCAM_SETTINGS				Tənzimləmələr
+NO_DEVICE				Deaktiv edilib
+WEBCAM_FRAME_SIZE			Mənbə kadr ölçüsü
+WEBCAM_FRAME_SIZE_DEFAULT		Standart ölçü
+WEBCAM_FLIP_UP_DOWN			Yuxarı-aşağı çevirmək
+WEBCAM_FLIP_RED_BLUE			Qırmızı və mavi rəngləri çevirmək

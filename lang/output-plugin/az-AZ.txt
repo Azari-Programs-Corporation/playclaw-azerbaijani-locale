@@ -1,0 +1,169 @@
+//
+//                Tərcümə Edilən Proqram : PlayClaw6
+//                Tərcümə Edən Şirkət: Azera Oyunlar Korporasiyası
+//                Tərcüməçi: Miryusif Rəhimov
+//                Elektron Poçt: miryusifrahimov@gmail.com & aok@gmail.com
+//                Veb Sayt: www.aok.az & www.eleqant.az
+//                Youtube Kanalı: www.youtube.com/aok.az & www.youtube.com/eleqant.az
+//                Facebook Səhifəsi: www.fb.com/aok.az & www.fb.com/eleqant.az
+//
+//                PlayClaw3 proqramı Azera Proqramlar Korporasiyası'nın 
+//                yaradıcısı Miryusif Rəhimov tərəfindən Azərbaycan Dili'nə tərcümə 
+//                edilmişdir. 
+//
+//                Bütün hüqüqlar qorunmuşdur...
+//
+
+
+
+/////// Çıxış örtük tənzimləmələri
+
+
+
+OUT_OVERLAY			Output information
+OUT_OVERLAY_TITLE		Output overlay settings
+OUT_RENDER_OPTIONS		Rendering options
+OUT_FONT			Font
+OUT_TEXT_OUTLINE		Text outline
+OUT_DRAW_BACK			Fill background
+OUT_NORMAL_COLOR		Default color
+OUT_RECORD_COLOR		Recording color
+OUT_STREAM_COLOR		Streaming color
+OUT_PRERECORD_COLOR		PreRecording color
+
+OUT_SPEC_OPTIONS		What to draw
+OUT_SPEC_FPS			Frame rate (FPS)
+OUT_SPEC_FILE_DUR		Recorded file duration
+OUT_SPEC_FILE_SIZE		Recorded file size
+OUT_SPEC_PREREC_SIZE		PreRecorded duration
+OUT_SPEC_FPS_ALWAYS		Draw FPS always
+OUT_SPEC_STREAM_DUR		Streaming duration
+OUT_SPEC_STREAM_BITRATE		Actual bitrate
+
+
+
+
+
+/////// output extension settings
+
+
+OUT_EXT				Recording & Streaming
+
+OUT_VIDEO			Video
+OUT_FPS				FPS
+OUT_FRAMERATE			Video framerate
+OUT_ENCODING_QUALITY		Video quality
+OUT_ENCODING_QUALITY_LOW	Low
+OUT_ENCODING_QUALITY_NORMAL	Normal
+OUT_ENCODING_QUALITY_HIGH	High
+
+OUT_CAPTURE_MODE		Capture mode
+OUT_CAPTURE_MODE_GAME		Game
+OUT_CAPTURE_MODE_DESKTOP	Desktop
+OUT_CAPTURE_MODE_EVERYTHING	Everything
+
+OUT_DISPLAY_PRIMARY		Use primary
+OUT_GAME_ANY			Any foreground game
+
+OUT_ENCODER			Encoder
+OUT_ENCODER_PRESET		Load preset
+OUT_ENCODER_PRESET_SIZE		Low size
+OUT_ENCODER_PRESET_QUALITY		High quality
+OUT_ENCODER_CUSTOMIZE		Customize
+OUT_VIDEO_DRAW_CURSOR		Draw cursor
+
+OUT_LOCAL			Recording
+OUT_LOCAL_FILE_FOLDER		Folder for files
+OUT_LOCAL_FILE_BROWSE		Browse
+OUT_LOCAL_FILE_PROCESS		Add process name
+OUT_LOCAL_FILE_DATE		Add date/time
+OUT_LOCAL_PREREC_BUFFER_SIZE	PreRecording buffer size and location
+OUT_LOCAL_PREREC_SECONDS	seconds
+
+OUT_STREAM			Streaming
+OUT_STREAM_SERVICE		Service
+OUT_STREAM_SERVICE_CUSTOM	Custom
+OUT_STREAM_SERVER		Server
+OUT_STREAM_URL			URL
+OUT_STREAM_KEY			Key
+OUT_STREAM_KEY_HIDE		Hide
+OUT_STREAM_KEY_SHOW		Show
+
+OUT_AUDIO			Audio
+OUT_AUDIO_MIX			Mix audio sources in one track
+OUT_AUDIO_SEPARATE		Save audio in separate file(s)
+OUT_AUDIO_MIC_MONO		Force microphone mono
+OUT_AUDIO_BITRATE		Encoding bitrate, kbps
+
+
+
+////////////// codecs //////////////////////////
+
+MJPEG_QUALITY			Quality
+MJPEG_THREADS			Threads count
+MJPEG_COLOR_RANGE		Use full color range (0-255)
+MJPEG_Q100			100 (Best, Slow)
+MJPEG_Q50			50 (Worst, Fast)
+
+H264_SEQ_CTRL			Frames sequence control
+H264_KEYINT			Keyframes interval, seconds
+H264_AMD_BFRAMES		B-frames count (0-3)
+H264_NV_BFRAMES			B-frames count (0-4)
+H264_QSV_BFRAMES		B-frames count (0-7)
+H264_BITRATE_CTRL		Bitrate control
+H264_BITRATE_METHOD		Control method
+H264_BITRATE			Bitrate, kbps
+H264_MAX_BITRATE		Max bitrate
+H264_AMD_2PASS			Rate control pre-analysis
+H264_QSV_ASYNC			Async depth (1-7)
+H264_ICQ			ICQ Quality (1-51)
+H264_LA				LA depth (10-100)
+H264_ACC			Accuracy (0-10000)
+H264_CONV			Convergence (0-10)
+H264_OPENH_SKIP_FRAMES		Skip frames to keep bitrate
+H264_CABAC			Enable CABAC
+H264_NUM_THREADS		Threads count
+
+RC_CBR				Constant bitrate
+RC_VBR				Variable bitrate
+RC_CQP				Constant quality param
+RC_VCM				Video conferencing mode
+RC_AVBR				Average VBR
+RC_ICQ				Intelligent Constant Quality
+RC_LAICQ			LookAhead & ICQ
+RC_LA				LookAhead
+RC_CBR_LD_HQ			Constant bitrate / Low Delay High Quality
+RC_CBR_HQ			Constant bitrate / Hiqh Quality
+RC_VBR_HQ			Variable bitrate / High Quality
+
+OUT_CROPPING			Cropping
+
+
+////////// global hotkeys ////////////
+OUT_HOTKEYS_GROUP		Output
+OUT_HOTKEY_START_RECORD		Recording start/stop
+OUT_HOTKEY_START_STREAM		Streaming start/stop
+OUT_HOTKEY_START_PRERECORD	PreRecording start/stop
+OUT_HOTKEY_FLUSH_PRERECORD	Flush PreRecorded buffer
+OUT_HOTKEY_CANCEL_RECORD	Cancel recording
+
+
+///////////// Audio capture extension ///////////////////
+
+AUDIO_CAPTURE			Audio sources
+AUDIO_DEFAULT_SOURCES		Use default system sources
+AUDIO_SOURCE_NAME		Source name
+AUDIO_VOLUME			Volume
+AUDIO_PUSH_TO_CAPTURE		Capture only when pressed
+AUDIO_REMOVE			Remove
+AUDIO_ADD_SOURCE		Add source
+
+
+///////////// Output bookmarks extension
+
+OUT_BOOK_EXT			Capture bookmarks
+OUT_BOOK_HOTKEY			Make bookmark hotkey
+
+
+///////////// Simple mode //////////////////////
+SIMPLE_ADD_MIC			Add default microphone

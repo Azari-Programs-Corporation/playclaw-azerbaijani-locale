@@ -1,0 +1,321 @@
+//
+//                Tərcümə Edilən Proqram : PlayClaw6
+//                Tərcümə Edən Şirkət: Azera Oyunlar Korporasiyası
+//                Tərcüməçi: Miryusif Rəhimov
+//                Elektron Poçt: miryusifrahimov@gmail.com & aok@gmail.com
+//                Veb Sayt: www.aok.az & www.eleqant.az
+//                Youtube Kanalı: www.youtube.com/aok.az & www.youtube.com/eleqant.az
+//                Facebook Səhifəsi: www.fb.com/aok.az & www.fb.com/eleqant.az
+//
+//                PlayClaw3 proqramı Azera Proqramlar Korporasiyası'nın 
+//                yaradıcısı Miryusif Rəhimov tərəfindən Azərbaycan Dili'nə tərcümə 
+//                edilmişdir. 
+//
+//                Bütün hüqüqlar qorunmuşdur...
+//
+//
+
+CURRENT_VERSION			Yığım %d (%s)
+NEW_VERSION_AVAILABLE		Yeni versiya (#%d) mövcuddur.\n\nProqramı bağlayıb bu yeniləməni yükləmək istəyirsinizmi?
+NEW_VERSION_CHANGESLIST		Ən vacib dəyişikliklər:%s
+NEW_VERSION_RELEASE_NOTES	Buraxılış qeydləri
+NEW_VERSION_YES			Bəli, yüklə
+NEW_VERSION_NO			Xeyr, növbəti dəfə
+NEW_VERSION_CANCEL		Xeyr, bu xatırlatmanı söndür
+
+OK				Tamam
+Open			Aç
+Cancel			Ləğv Et
+Close			Bağla
+YES				Bəli
+NO				Xeyr
+
+NO_FILE_NAME			Fayl təyin olunmayıb
+
+// müxtəlif
+TEXT_SETTINGS_CHANGED_RESTART	Bəzi dəyişikliklərin tətbiqi üçün proqramı yenidən başlatmaq lazımdır
+HOTKEY_CLICK_CONFIG		Qısayol təyin etmək üçün sətirə klikləyin
+HOTKEYS_HINT			Üç düyməyə qədər basın və ya ləğv etmək üçün Escape basın
+HOTKEY_NOT_BOUND		Təyin olunmayıb
+
+STEAM_NOT_STARTED		Kritik səhv.\n\nProqram işə salıcıya qoşula bilmir. Zəhmət olmasa proqramı Steam müştərisindən başladın.
+STEAM_NO_AUTH			Kritik səhv.\n\nSteam-də avtorizasiya mümkün deyil. Proqramı aktivləşdirmək üçün onu Steam müştərisindən başladın.
+
+OUT_ERROR_DESKTOP_GAME_MODE			Oyun rejimində masaüstünü çəkmək mümkün deyil.\nZəhmət olmasa Çıxış parametrlərini yoxlayın.
+OUT_ERROR_DESKTOP_AERO_OFF			Windows Aero söndürülüb.\nMasaüstünü çəkmək üçün Aero-nu aktivləşdirməlisiniz.
+
+ASK_EXTENSION_IMPORT		<%S> plagin üçün yeni parametrləri idxal etmək istəyirsinizmi?
+
+//////// qısayol redaktoru /////////
+HOTKEY_TITLE			Ad
+HOTKEY_VALUE			Qısayol düyməsi
+
+// müvəqqəti
+HOTKEY_RESET_FPS_STAT		FPS statistikasını sıfırla
+
+//////// rəng seçimi dialoqu /////////
+COLOR_SELECT_TITLE		Rəng seç
+COLOR_SELECT_HSB		Çalar, Doyma və Parlaqlıq
+COLOR_SELECT_SAMPLE		Nümunə
+COLOR_SELECT_RGBA		RGBA
+COLOR_SELECT_R			Qırmızı
+COLOR_SELECT_G			Yaşıl
+COLOR_SELECT_B			Mavi
+COLOR_SELECT_A			Alfa
+
+
+
+/////// Overlays redaktoru //////////////
+MENU_OVERLAYS				Örtüklər
+
+MENU_OVERLAY_LOCK			Qatları kilidlə
+MENU_OVERLAY_ADD			Qat əlavə et
+MENU_SCENE_ITEM_ADD_SPECIAL	Xüsusi əlavə et
+MENU_OVERLAY_DUPLICATE		Obyekti çoxalt
+MENU_OVERLAY_REMOVE			Obyekti sil
+
+MENU_OVERLAY_RENDER_INGAME		Oyunda göstər
+MENU_OVERLAY_RENDER_INOUTPUT	Çıxışda göstər
+MENU_OVERLAY_RENDER_INSSHOT		Ekran görüntüsündə göstər
+SHORT_OVERLAY_RENDER_TYPE		Görünürlük
+SHORT_OVERLAY_RENDER_INGAME		Oyun
+SHORT_OVERLAY_RENDER_INOUTPUT	Çıxış
+SHORT_OVERLAY_RENDER_INSSHOT	Ekran görüntüsü
+
+MENU_OVERLAY_RENDER_ORDER		Çəkiliş sırası
+MENU_OVERLAY_RENDER_MOVE_TOP	Ən üstünə daşı
+MENU_OVERLAY_RENDER_MOVE_UP		Yuxarı daşı
+MENU_OVERLAY_RENDER_MOVE_DOWN	Aşağı daşı
+MENU_OVERLAY_RENDER_MOVE_BOTTOM	Ən altına daşı
+
+MENU_OVERLAY_TRANSFORM_RESET		Dönüşümü sıfırla
+MENU_OVERLAY_TRANSFORM_KEEP_ASPECT	Nisbəti qoruyun
+
+MENU_OVERLAY_TOGGLE_HOTKEY			Çəkilişi açıb-söndürmə qısayolu
+
+MENU_OVERLAY_INTERACTIVE_MODE_ON	İnteraktiv rejimə gir
+MENU_OVERLAY_INTERACTIVE_MODE_OFF	İnteraktiv rejimdən çıx
+MENU_OVERLAY_RENAME					Adını dəyiş
+MENU_OVERLAY_PROPS					Xüsusiyyətlər...
+
+DASH_OVERLAY_ADD		Əlavə et
+DASH_OVERLAY_REMOVE		Sil
+DASH_OVERLAY_PROPS		Xüsusiyyətlər
+
+OVERLAY_UPDATE_RATE		Yeniləmə tezliyi
+OVERLAY_MULT_COLOR		Rəng filtri
+
+
+OVR_EFFECTS					Çıxış örtük effektləri
+OVR_EFFECTS_ADD_EFFECT		Effekt əlavə et
+OVR_EFFECTS_SCROLL			Sürüşdürmə
+OVR_EFFECTS_SCROLL_SPEEDX	Üfüqi sürət
+OVR_EFFECTS_SCROLL_SPEEDY	Şaquli sürət
+OVR_EFFECTS_CHROMA_KEY		Chroma açarı
+OVR_EFFECTS_CHROMA_KEY_COLOR	Açar rəng
+OVR_EFFECTS_CHROMA_KEY_GREEN	Yaşıl
+OVR_EFFECTS_CHROMA_KEY_BLUE		Mavi
+OVR_EFFECTS_CHROMA_KEY_CUSTOM	Fərdi
+OVR_EFFECTS_CHROMA_KEY_COLOR_SPREAD			Rəng yayılması
+OVR_EFFECTS_CHROMA_KEY_COLOR_SMOOTH			Hamarlaşdırma
+OVR_EFFECTS_CHROMA_KEY_COLOR_SMOOTH_STRENGH	Hamarlaşdırma gücü
+OVR_EFFECTS_COLOR_KEY				Rəng açarı
+OVR_EFFECTS_COLOR_KEY_COLOR			Açar rəngi seç
+OVR_EFFECTS_MASK					Şəkil maskası
+OVR_EFFECTS_MASK_IMAGE				Şəkil faylı
+OVR_EFFECTS_MASK_MODE				Maska rejimi
+OVR_EFFECTS_MASK_KEEP_ASPECT		Maska şəklinin nisbətini saxla
+OVR_EFFECTS_MASK_MODE_ALPHA_MASK	Alfa maskası
+OVR_EFFECTS_MASK_MODE_COLOR_MASK	Rəng maskası
+OVR_EFFECTS_MASK_MODE_ALPHA_BLEND	Alfa qarışığı
+OVR_EFFECTS_MASK_MODE_COLOR_ADD		Rəng əlavə etmə
+OVR_EFFECTS_MASK_MODE_COLOR_MUL		Rəng vurma
+OVR_EFFECTS_MASK_MODE_COLOR_SUB		Rəng çıxma
+OVR_EFFECTS_CROP					Kəs/Genislet
+OVR_EFFECTS_CROP_EXPAND_COLOR		Genisletmə rəngi
+
+// sınaq xatırlatması
+TRIAL_REMINDER			Siz %s demo versiyasından istifadə edirsiniz.\nBütün demo məhdudiyyətlərini aradan qaldırmaq və bu aləti daha yaxşı etmək üçün lisenziya alın!
+TRIAL_REMINDER2			Ən əlverişli və informativ aləti yaratmaq istəyirik ki, bu da sizə dar boğazları tapmağa və sisteminiz haqqında bütün vacib məlumatları təhlil etməyə kömək edəcək.\n\nTəşəkkürlər!\n\nSınaq məhdudiyyəti: ekran üzərində "demo" örtüyü.
+TRIAL_REMINDER3			Lisenziya aldığınızda, proqramı daha yaxşı etməyimizə kömək edirsiniz.\nİcmanın bir hissəsi olun!
+TRIAL_GET_LICENSE		Lisenziya al
+TRIAL_ACTIVATE			Proqramı aktivləşdir
+TRIAL_TRY_IT			Sına
+
+// aktivləşdirmə
+ACTIVATION_DIALOG		Aktivləşdirmə
+ACTIVATION_CODE			Aktivləşdirmə kodu
+ACTIVATION_ONLINE		Onlayn aktivləşdir
+ACTIVATION_WRONG_CODE	Yanlış aktivləşdirmə kodu
+ACTIVATION_CODE_OK		Aktivləşdirdiyiniz üçün təşəkkürlər!
+ACTIVATION_ERROR		Proqramı aktivləşdirmə xətası:\n\n%s
+ACTIVATION_IS_IN_PROGRESS	Aktivləşdirilir...
+ACTIVATION_NEED_UPGRADE		Görünür ki, sizdə Standart lisenziya var. Bu proqram versiyası ilə istifadə etmək üçün lisenziyanızı yüksəltməlisiniz.\n\nDaha çox bilmək istəyirsinizsə, Bəli düyməsini basın.
+
+// bilirdinizmi?
+DIDYOUKNOW_TITLE				Bilirdinizmi?
+DIDYOUKNOW_DONT_SHOW_ANYMORE	Artıq başlanğıcda göstərmə
+DIDYOUKNOW_NEXT					Növbəti təsadüfi ipucu
+
+// örtüklər üçün ümumi çəkiliş seçimləri
+RENDER_OPTIONS			Çəkiliş seçimləri
+MAIN_FONT				Əsas şrift
+ANTIALIASED_FONT		Kənarları hamarlanmış şrift
+DEFAULT_COLOR			Standart rəng
+TEXT_OUTLINE			Mətn konturu
+LEFT_ALIGN				Sola hizalama
+OUTLINE_NONE			Heç biri
+OUTLINE_SIMPLE			Sadə kölgələmə
+OUTLINE_FULL			Tam kontur
+
+
+
+/////// MENUs /////////////////////////
+
+MENU_SCENES				Səhnələr
+MENU_SCENES_SAVE		Səhnəni yadda saxla
+MENU_SCENES_MANAGER		Səhnə meneceri
+MENU_SCENES_RECENT		Son səhnələr
+MENU_SCENES_EXIT		Proqramdan çıx
+
+MENU_ITEM			Səhnə Objekti
+
+MENU_SETTINGS				Tənzimləmələr
+MENU_SETTINGS_SIMPLE_MODE	Sadə interfeys rejiminə keç
+MENU_SETTINGS_ADV_MODE		Qabaqcıl interfeys rejiminə keç
+MENU_SETTINGS_COMMON		Ümumi tənzimləmələr
+MENU_SETTINGS_SCREENSHOTS	Ekran görüntüləri
+MENU_SETTINGS_BLACKLIST		Əməliyyatları qara siyahıya sal
+
+MENU_VIEW			Görünüş
+MENU_VIEW_TOGGLE_TOOLBAR		Alətlər çubuğu
+MENU_VIEW_TOGGLE_DASHBOARD		İdarə paneli
+
+DASHBOARD_CHILD_SCENE_ITEMS		Səhnə Objekti
+DASHBOARD_CHILD_ITEM_PROPS		Obyekt xüsusiyyətləri
+DASHBOARD_CHILD_ITEM_EFFECTS	Örtük effektləri
+DASHBOARD_CHILD_ITEM_SETTINGS	Obyekt tənzimləmələri
+
+MENU_VIEW_LAYOUT				Tərtibat
+MENU_VIEW_LAYOUT_DASH_RIGHT		İdarə paneli sağda
+MENU_VIEW_LAYOUT_DASH_BOTTOM	İdarə paneli aşağıda
+MENU_VIEW_LAYOUT_DASH_LEFT		İdarə paneli solda
+
+MENU_VIEW_TOGGLE_FULLSCREEN		Tam ekran\tAlt+Enter
+MENU_VIEW_CENTER_SCREEN			Görünüşü standart vəziyyətə sıfırla
+
+MENU_HELP				Kömək
+MENU_HELP_ACTIVATE		Proqramı aktivləşdir...
+MENU_HELP_OPEN_WWW		Proqramın veb saytını aç
+MENU_HELP_DIDYOUKNOW		Təsadüfi "Bilirdinizmi?" ipucunu aç
+MENU_HELP_SUPPORT		Dəstək səhifəsini aç
+MENU_HELP_TUTORIALS		Təlimatlar
+MENU_HELP_SUGGEST_TUTORIALS	Qabaqcıl rejimə keçdiniz.\nProqramın video təlimatlarını görmək istəyirsinizmi?\n\nOnları həmçinin Kömək menyusundan aça bilərsiniz.
+MENU_HELP_OPEN_SETTINGS		Tənzimləmə faylları olan qovluğu göstər
+MENU_HELP_SHOW_LOG		Jurnal faylını göstər
+MENU_HELP_TWITTER		Twitter-i aç
+MENU_HELP_VK			VKontakte qrupunu aç
+MENU_HELP_ABOUT			Proqram haqqında...
+
+MENU_ORDER			Sıra
+
+TRAYMENU_CLOSE			Çıxış
+
+///////// About dialog //////////////////////
+ABOUT_DIALOG			Proqram haqqında
+ABOUT_COPYRIGHT			Eduard Kozadaev
+ABOUT_ACTIVATED			Proqram aktivləşdirilib.
+ABOUT_TRIAL			Proqram sınaq rejimindədir.
+
+//////// Scene properties ///////////////////
+SCENES_DIALOG		Səhnə meneceri
+SCENES_LIST			Mövcud səhnələr
+SCENES_LOAD			Yüklə
+SCENES_BIND			Qısayol düyməsi bağla
+SCENES_NEW			Yeni
+SCENES_DUPLICATE		Çoxalt
+SCENES_RENAME			Adını dəyiş
+SCENES_DELETE			Sil
+SCENES_SHOW_TEMPLATES		Şablonları göstər
+SCENES_NEW_FROM_TEMPLATE	Şablondan yeni
+
+SCENE_NAME			Ad
+SCENE_HOTKEY		Yükləmək üçün qısayol
+
+SCENE_NAME_DIALOG		Səhnə adı
+SCENE_EMPTY_NAME        Boş səhnə adı
+SCENE_ALREADY_EXISTS	Bu adla səhnə artıq mövcuddur
+SCENE_DELETE_SURE		Seçilmiş səhnəni silmək istədiyinizə əminsinizmi?
+
+
+/////// Ümumi tənzimləmələr ///////////////////////
+
+SETTINGS_DIALOG			Ümumi tənzimləmələr
+SETTINGS_EDITOR			Səhnə redaktoru
+
+SETTINGS_BACK_IMAGE			Arxa fon
+SETTINGS_SOLID_COLOR		Düz rəng
+SETTINGS_IMAGE_FILE			Yerli və ya uzaq şəkil faylı
+SETTINGS_CAPTURE_IMAGE		Tutulmuş şəkil
+
+SETTINGS_SNAP_GRID			Şəbəkəyə yapışdır
+SETTINGS_DRAW_GRID_SIZE		Bu ölçüdə şəbəkə çək:
+SETTINGS_PHOTOSHOP_ZOOM		Photoshop bənzəri yaxınlaşdırma
+SETTINGS_HILIGHT_ACTIVE_OVERLAY	Yalnız aktiv qatı vurğula
+
+SETTINGS_OVERLAYS			Qat tənzimləmələri
+SETTINGS_SCALE_OVERLAYS		Qatları oyun içində avtomatik miqyasla
+SETTINGS_TOGGLE_OVERLAYS	Qatları açıb-söndürmə qısayolu
+
+SETTINGS_ADDITIONAL			Əlavə tənzimləmələr
+SETTINGS_LANGUAGE			İnterfeys dili
+SETTINGS_START_WITH_WINDOWS	Windows ilə avtomatik başlat
+SETTINGS_START_MINIMIZED	Simge vəziyyətində başlat
+SETTINGS_DONOT_USE_TRAY		Sistem tepsisindən simgeni çıxar
+SETTINGS_MINIMIZE_TRAY		Sistem tepsisinə minimallaşdır
+SETTINGS_CLOSE_MINIMIZE		Bağla düyməsi ilə simge vəziyyətinə sal
+SETTINGS_CHECK_UPDATE		Açılışda yeniləməni yoxla
+SETTINGS_SHOW_HINTS			Alət ipuclarını göstər
+
+/////// Çərçivə tənzimləmələri //////////////////////////
+
+SETTINGS_FRAME			Çərçivə tənzimləmələri
+SETTINGS_FRAME_WORKSPACE_SIZE	Çıxış çərçivə ölçüsü
+SETTINGS_FRAME_SIZE_DESKTOP	Masaüstü ölçüsü
+SETTINGS_FRAME_SIZE_CUSTOM	Fərdi
+
+/////// Ekran görüntüləri tənzimləmələri /////////////////////
+
+SCREENSHOTS_SETTINGS		Oyun ekran görüntüləri tənzimləmələri
+SCREENSHOTS_FOLDER_PATH		Şəkil qovluğu yolu
+SCREENSHOTS_FOLDER_FILE_PROCESS		Proses adını əlavə et
+SCREENSHOTS_FOLDER_FILE_DATE		Tarix/vaxt əlavə et
+SCREENSHOTS_CODEC		Kodek
+SCREENSHOTS_HOTKEY		Qısayol
+SCREENSHOTS_SHOW_OVERLAYS	Ekran görüntülərində qatları göstər
+SCREENSHOTS_HOTKEY_NAME		Ekran görüntüsü al
+
+/////// Qara siyahı tənzimləmələri /////////////////////
+
+BLACKLIST_SETTINGS		Proseslərin qara siyahısı
+BLACKLIST_DETECTED		Aşkarlanmış proseslər
+BLACKLIST_BLOCKED		Bloklanmış proseslər
+BLACKLIST_BLOCK			Blokla >
+BLACKLIST_UNBLOCK		< Blokdan çıxar
+BLACKLIST_SELECT		Seç...
+BLACKLIST_ENTER_MANUALLY	Əl ilə daxil et
+BLACKLIST_ENTER_PROCESS		Proses adını daxil et
+
+/////// Təlimatlar ////////////////////////////
+
+TUTORIALS_DIALOG			Video təlimatlar
+TUTORIALS_QUICK_START		Tez başlanğıc
+TUTORIALS_SCENE_OVERLAYS	Səhnələr və Qatlar
+//TUTORIALS_SECTION_OVERLAYS		Qatlar
+//TUTORIALS_OVERLAYS_SETUP			Qatların qurulması
+//TUTORIALS_OVERLAYS_TS3			Teamspeak 3
+
+////// ipucları //////////
+HINT_OVERLAY0			Qat üzərinə klikləyin ki, onun xüsusiyyətlərini və tənzimləmələrini alət panellərində görün.\nStandart olaraq onlar önizləmə ekranının sağ və sol tərəfindədir.\n\nDaha çox seçimləri görmək üçün sağ siçan düyməsi ilə klikləyin.\n\nProqram tənzimləmələrində ipuclarını söndürə bilərsiniz.\n
+
+HINT_FULLSCREEN			Tam ekran rejimini söndürmək üçün Alt+Enter basın

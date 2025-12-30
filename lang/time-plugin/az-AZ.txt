@@ -1,0 +1,44 @@
+////////// Vaxt örtük tənzimləmələri //////////////
+TIME_OVERLAY			Vaxt
+
+TIME_OVERLAY_OPTIONS_DIALOG	Vaxt örtük seçimləri
+
+TIME_RENDER_OPTIONS     Çizim seçimləri
+TIME_MAIN_FONT			Əsas şrift
+TIME_DEFAULT_COLOR		Standart rəng
+TIME_TEXT_OUTLINE		Mətn konturu
+TIME_LEFT_ALIGN			Sola hizalama
+
+TIME_OUTLINE_NONE		Heç biri
+TIME_OUTLINE_SIMPLE		Sadə kölgələmə
+TIME_OUTLINE_FULL		Tam kontur
+
+TIME_SETTINGS			Vaxt tənzimləmələri
+
+TIME_MODE_CLOCK			Saat
+TIME_MODE_STOPWATCH		Xronometr
+TIME_MODE_TIMER			Taymer
+
+TIME_TYPE				Vaxt rejimi
+TIME_CLOCK_24HOURS		24-saat rejimi
+TIME_CLOCK_SECONDS		Saniyələri göstər
+TIME_CLOCK_SHOW_DAY		Həftənin gününü göstər
+
+TIME_STOPWATCH_HOTKEY		Başlat/dayandır qısayolu
+TIME_STOPWATCH_RESET_HOTKEY	Sıfırlama qısayolu
+TIME_STOPWATCH_SHOW_100TH	Yüksək dəqiqlik
+
+TIME_TIMER_INIT_VALUE		İlkin dəyər
+TIME_TIMER_ALARM_VALUE		Siqnal dəyəri
+TIME_TIMER_ALARM_STOP_DELAY	Siqnalı dayandırma gecikməsi
+TIME_TIMER_ALARM_HIDE_DELAY	Siqnalı gizlətmə gecikməsi
+TIME_TIMER_HOTKEY			Başlat/dayandır qısayolu
+TIME_TIMER_ALARM_COLOR		Siqnal rəngi
+
+TIMER_ERROR_1			Taymerin ilkin dəyəri siqnal dəyərindən böyük olmalıdır.
+TIMER_ERROR_2			Taymerin ilkin dəyəri sıfırdan böyük olmalıdır.
+
+BTC_OVERLAY					Bitcoin
+BTC_OVERLAY_OPTIONS_DIALOG	Bitcoin örtük seçimləri
+BTC_EXCHANGE_RATE_USD		BTC qiymətini göstər (USD ilə)
+BTC_YOUR_MONEY				Sənin BTC pulunu USD ilə göstər

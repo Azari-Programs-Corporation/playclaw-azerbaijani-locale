@@ -1,0 +1,3 @@
+COLOR_OVERLAY			Rəng doldurması
+
+MAIN_COLOR			Əsas rəng

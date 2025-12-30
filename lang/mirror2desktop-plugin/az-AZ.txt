@@ -1,0 +1,25 @@
+//
+//                Tərcümə Edilən Proqram : PlayClaw6
+//                Tərcümə Edən Şirkət: Azera Oyunlar Korporasiyası
+//                Tərcüməçi: Miryusif Rəhimov
+//                Elektron Poçt: miryusifrahimov@gmail.com & aok@gmail.com
+//                Veb Sayt: www.aok.az & www.eleqant.az
+//                Youtube Kanalı: www.youtube.com/aok.az & www.youtube.com/eleqant.az
+//                Facebook Səhifəsi: www.fb.com/aok.az & www.fb.com/eleqant.az
+//
+//                PlayClaw3 proqramı Azera Proqramlar Korporasiyası'nın 
+//                yaradıcısı Miryusif Rəhimov tərəfindən Azərbaycan Dili'nə tərcümə 
+//                edilmişdir. 
+//
+//                Bütün hüqüqlar qorunmuşdur...
+//
+//
+
+MIRROR2DESKTOP		Masaüstünə əks etdir
+M2D_BACK_COLOR		Widget arxa rəngi
+
+M2D_TOPMODE			Widget mövqeyi
+M2D_ONTOP			Üstdə
+M2D_BOTTOM			Digər pəncərələrin altında
+
+M2D_PRESS_CTRL_HINT	Siçanı CTRL düyməsini basılı saxlayaraq istifadə edin ki, widgetı masaüstündə hərəkət etdirəsiniz. Əgər CTRL basılı deyilsə, widget siçan üçün "görünməz" olur.

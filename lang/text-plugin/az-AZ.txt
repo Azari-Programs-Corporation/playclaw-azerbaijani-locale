@@ -1,0 +1,20 @@
+
+
+///////// Mətn örtük tənzimləmələri /////////
+
+TEXT_OVERLAY			Mətn
+
+TEXT_OVERLAY_OPTIONS_DIALOG	Mətn örtük seçimləri
+
+TEXT_RENDER_OPTIONS		Çizim seçimləri
+TEXT_MAIN_FONT			Şrift
+TEXT_DEFAULT_COLOR		Standart rəng
+TEXT_TEXT_OUTLINE		Mətn konturu
+TEXT_LEFT_ALIGN			Sola hizalama
+
+TEXT_SOURCE				Mətn mənbəyi
+TEXT_DIRECT				Düz mətn
+TEXT_FILE				Mətn faylı
+
+TEXT_VALUE				Mətni daxil et
+TEXT_FILE_PATH			Mətn faylının yolu

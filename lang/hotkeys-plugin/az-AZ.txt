@@ -1,0 +1,7 @@
+
+
+///////// Qısayol redaktoru  /////////
+
+HOTKEYS_EDIT_EXT		Qısayol düymələri redaktoru
+
+HOTKEYS_EDIT_EXT_DLG		Ümumi qısayol düymələri redaktoru

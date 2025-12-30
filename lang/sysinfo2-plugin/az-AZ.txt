@@ -1,0 +1,290 @@
+//
+//                Tərcümə Edilən Proqram : PlayClaw6
+//                Tərcümə Edən Şirkət: Azera Oyunlar Korporasiyası
+//                Tərcüməçi: Miryusif Rəhimov
+//                Elektron Poçt: miryusifrahimov@gmail.com & aok@gmail.com
+//                Veb Sayt: www.aok.az & www.eleqant.az
+//                Youtube Kanalı: www.youtube.com/aok.az & www.youtube.com/eleqant.az
+//                Facebook Səhifəsi: www.fb.com/aok.az & www.fb.com/eleqant.az
+//
+//                PlayClaw3 proqramı Azera Proqramlar Korporasiyası'nın 
+//                yaradıcısı Miryusif Rəhimov tərəfindən Azərbaycan Dili'nə tərcümə 
+//                edilmişdir. 
+//
+//                Bütün hüqüqlar qorunmuşdur...
+//
+
+
+
+/////// Sistem məlumat örtük tənzimləmələri //////////////////
+SI_OVERLAY			Sistem məlumatı
+SI_OVERLAY2			Sistem məlumatı 2.0 (eksperimental)
+SI_OVERLAY2SIMPLE		Sistem məlumatı 2.0
+
+SI_WAIT_LOADING			Avadanlığın işə salınmasını gözləyir...
+
+SI_OVERLAY_OPTIONS_DIALOG	Sistem məlumatı örtük seçimləri
+SI_RENDER_OPTIONS		Çizim seçimləri
+SI_MAIN_FONT			Əsas şrift
+SI_DEFAULT_COLOR		Standart rəng
+SI_TEXT_OUTLINE			Mətn konturu
+SI_LEFT_ALIGN			Sola hizalama
+SI_SHOW_INDEX			Cihaz indeksini göstər
+SI_LOGICAL_INDEX		Məntiqi indeks
+SI_NAME_INDEX			Adı indeks kimi göstər
+SI_DRAW_SENSOR_UNITS	Sensor vahidlərini göstər
+SI_DRAW_SMALL_UNITS		Kiçik vahidləri göstər
+SI_DRAW_NAMES			Cihaz adlarını göstər
+SI_APPLY_ALERTS			Xəbərdarlıq hadisələrini tətbiq et
+SI_APPLY_ALERTS_TO_TEXT	Xəbərdarlıqları dəyər mətninə tətbiq et
+SI_SENSOR_INDENT		Sensorlar arasındakı girinti
+SI_LINE_HEIGHT			Sətir hündürlüyü
+SI_SENSOR_DEVICE_COLOR	Cihaz rəngləri ilə sensor rənglərini uyğunlaşdır
+
+SI_OUTLINE_NONE			Heç biri
+SI_OUTLINE_SIMPLE		Sadə kölgələmə
+SI_OUTLINE_FULL			Tam kontur
+
+SI_ENABLED_SENSORS		Aktiv sensorlar
+SI_ALL_SENSORS			Hamısı
+SI_HINT_ADD_GROUP		Bütün qrupu əlavə et
+SI_HINT_ADD_SENSOR		Tək sensor əlavə et
+SI_ADD_SENSOR			Sensor və ya qrup əlavə et
+SI_ADD_TEXT_LABEL		Mətn etiketi əlavə et
+SI_DEL_SENSOR			Sensoru sil
+SI_DEVICE_NAME_DIALOG	Cihaz adı
+
+SI_CUSTOM_COLOR			Fərdi rəng istifadə et
+SI_TEXT_LABEL			Mətn etiketi	
+SI_CLOSE				Bağla
+SI_LABEL_MAIN_TEXT		Əsas mətn
+SI_LABEL_UNIT_TEXT		Əlavə mətn
+
+SI_HINT_CREATE_DEVICE		Fərdi cihaz yarat
+SI_HINT_DELETE_DEVICE		Cihazı sil
+SI_HINT_RENAME_DEVICE		Cihazı yenidən adlandır
+SI_HINT_SENSOR_MOVE_UP		Yuxarı hərəkət etdir
+SI_HINT_SENSOR_MOVE_DOWN	Aşağı hərəkət etdir
+SI_HINT_SENSOR_ALERTS		Xəbərdarlıq təyin et
+
+
+
+SI_ADD_DEVICE			Əlavə et
+SI_DEL_DEVICE			Sil
+
+SI_DEVICES_SENSORS		Cihazlar və Sensorlar
+SI_DEVICE_ORDER			Çizim sırası
+SI_AVAIL_SENSORS		Mövcud sensorlar
+SI_COLOR				Cihaz rəngi
+SI_NUM_LINES			Sətir sayı
+SI_AUTO_ARRANGE			Sensorları düz
+
+///// Sistem məlumatı qrafiki /////////////////
+SI_CHART_OVERLAY		Sistem məlumatı 2.0 qrafik
+
+SI_OVERLAY_CHART_OPTIONS	Sistem məlumatı qrafik örtük seçimləri
+SI_CHART_TYPE			Qrafik növü
+SI_CHART_TYPE_CURVES	Əyrilər
+SI_CHART_TYPE_LINES		Xətlər
+SI_CHART_HISTORY_LEN	Tarixçə, saniyə
+SI_CHART_DIR			İstiqamət
+SI_CHART_DIR_LEFT		Sola
+SI_CHART_DIR_RIGHT		Sağa
+SI_CHART_DRAW_AXES		Oxları çək
+SI_CHART_DRAW_TICKS		İşarələri çək
+SI_CHART_SENSOR			Sensor
+SI_CHART_DIR_UP			Yuxarı
+SI_CHART_DIR_DOWN		Aşağı
+SI_CHART_COLOR			Rəng
+SI_CHART_THICKNESS		Qalınlıq
+SI_CHART_LINES_AA		Xətlərin hamarlaşdırılması
+SI_CHART_OUTLINE		Konturu çək
+SI_CHART_NUMBERS		Rəqəmləri göstər
+SI_CHART_DYNAMIC_RANGE	Dinamik diapazon
+SI_CHART_RANGE_MIN		Minimum
+SI_CHART_RANGE_MAX		Maksimum
+
+SI_CHART_TYPE_AREA		Sahə qrafiki
+
+///// Sistem məlumatı çubuğu ///////////////////
+SI_BAR_OVERLAY			Sistem məlumatı 2.0 çubuq
+
+SI_OVERLAY_BAR_OPTIONS		Sistem məlumatı çubuq örtük seçimləri
+SI_BAR_SENSOR_COLOR		Sensor rəngi
+SI_BAR_DRAWBACK			Arxa fonu çək
+SI_BAR_DRAWRECT			Çərçivəni çək
+SI_BAR_DRAWMAX			Son maksimum dəyər
+SI_BAR_DIR				İstiqamət
+SI_BAR_DIR_TO_RIGHT		Sağa
+SI_BAR_DIR_TO_LEFT		Sola
+SI_BAR_DIR_TO_TOP		Yuxarı
+SI_BAR_DIR_TO_BOTTOM	Aşağı
+SI_BAR_SENSOR			Sensor
+SI_BAR_SENSOR_DRAW_VALUE	Dəyəri göstər
+SI_BAR_SENSOR_DRAW_NAME		Adı göstər
+SI_BAR_SENSOR_CUSTOM_MAX_VALUE	Fərdi maksimum sensor dəyərindən istifadə et
+
+
+//------- sensorlar -------------------------
+DEVICE_NAME			Cihaz adı
+
+// fps
+FPS_CURRENT			Anlıq FPS
+FPS_FRAMETIME		Kadr vaxtı, msan
+FPS_MIN				Minimum FPS
+FPS_AVG				Orta FPS
+FPS_MAX				Maksimum FPS
+FPS_FRAMESIZE		Oyun kadr ölçüsü
+FPS_RENDERTYPE		Oyun render növü
+FPS_PERC_1			FPS 1% aşağı
+FPS_PERC_01			FPS 0.1% aşağı
+
+// cpu
+CPU_LOAD			Nüvə istifadəsi
+CPU_TEMP			Nüvə temperaturu
+CPU_CLOCK			Nüvə tezliyi
+CPU_VID				Nüvə gərginliyi
+CPU_CRIT_TEMP		Kritik temperatur
+CPU_POWER_LIMIT		Güc limiti aşdı
+CPU_THERMAL_THROT	Termal məhdudlaşdırma
+
+// cpu average
+CPUA_LOAD			Orta CPU istifadəsi
+CPUA_TEMP			Orta CPU temperaturu
+CPUA_PACKAGE_TEMP	CPU paket temperaturu
+CPUA_FAN_RPM		Ventilyator sürəti
+CPUA_VCORE_VOLT		Vcore gərginliyi
+CPUA_FREQ			Maksimum tezlik
+
+// gpu
+GPU_CORE_LOAD		Nüvə istifadəsi
+GPU_CORE_TEMP		Nüvə temperaturu
+GPU_CORE_CLOCK		Nüvə tezliyi
+GPU_MEM_LOAD		Ümumi yaddaş istifadəsi
+GPU_MEM_LOAD_DYN	Dinamik yaddaş istifadəsi
+GPU_MEM_LOAD_DED	Ayrılmış yaddaş istifadəsi
+GPU_MEM_CLOCK		Yaddaş tezliyi
+GPU_FAN_SPEED		Ventilyator sürəti
+GPU_CORE_VOLTS		Nüvə gərginliyi
+GPU_MEM_USAGE		Yaddaş istifadəsi
+
+// ram
+PHYS_LOAD			Fiziki yaddaş istifadəsi
+PHYS_AVAIL			Fiziki yaddaş mövcud
+PHYS_TOTAL			Fiziki yaddaş ümumi
+PHYS_LOADADV		Fiziki yaddaş istifadəsi, genişləndirilmiş
+PHYS_AVAILADV		Fiziki yaddaş mövcud, genişləndirilmiş
+PAGE_LOAD			Səhifə faylı istifadəsi
+PAGE_LOADADV		Səhifə faylı istifadəsi, genişləndirilmiş
+DIMM0_TEMP			DIMM0 modul temperaturu
+DIMM1_TEMP			DIMM1 modul temperaturu
+DIMM2_TEMP			DIMM2 modul temperaturu
+DIMM3_TEMP			DIMM3 modul temperaturu
+DIMM4_TEMP			DIMM4 modul temperaturu
+DIMM5_TEMP			DIMM5 modul temperaturu
+
+// logical drives
+LDRV_FREE_SPACE		Diskin boş sahəsi
+LDRV_READ_SPEED		Diskin oxuma sürəti
+LDRV_WRITE_SPEED	Diskin yazma sürəti
+
+// physical drives
+DRV_TEMPERATURE		Diskin temperaturu
+DRV_READ_RATE		Diskin oxuma sürəti
+DRV_WRITE_RATE		Diskin yazma sürəti
+DRV_READ_ACT		Diskin oxuma aktivliyi
+DRV_WRITE_ACT		Diskin yazma aktivliyi
+
+// network interfaces
+NET_UP_RATE			Yükləmə sürəti
+NET_DL_RATE			Endirmə sürəti
+
+// ping
+PING_SERVER			Serverə ping
+
+/////// Benchmark tənzimləmələri /////////////////////
+BENCH_EXT			Benchmark...
+
+BENCH_SETTINGS_DIALOG		Benchmark tənzimləmələri
+BENCH_COMMON				Ümumi tənzimləmələr
+BENCH_RESET_HOTKEY			Statistikaları sıfırlama qısayolu
+BENCH_FLUSH_HOTKEY			Nəticəni saxlama qısayolu
+BENCH_SET_FPS_BACK_ON_SAVE	Saxlayarkən FPS örtüyünün arxa rəngini təyin et
+BENCH_FILE_FOR_REPORTS		Hesabatlar üçün fayl
+BENCH_ADVANCED				Qabaqcıl tənzimləmələr
+BENCH_ANALYSIS_ENABLED		FPS analizini aktiv et
+BENCH_WINDOW_DURATION		Analiz pəncərəsinin müddəti
+BENCH_DURATION_SECONDS		saniyə
+BENCH_MIN_FREQ_FILTER		Minimal dəyər filtri
+BENCH_FREQ_SMOOTH			Dəyərlərin hamarlaşdırılması
+
+
+/////// Xəbərdarlıq tənzimləmələri /////////////////
+ALERT_EXT			Sysinfo 2.0 Uyarılar
+
+ALERT_DIALOG			Sysinfo 2.0 Xəbərdarlıq tənzimləmələri
+//ALERT_ENABLE			Xəbərdarlıqları aktiv et
+//ALERT_SENSORS			Sensorlar
+ALERT_AVAILABLE			Mövcud uyarılar
+ALERT_SENS_ADD			Əlavə et
+ALERT_SENS_REMOVE		Sil
+ALERT_LIMITS			Limitlər
+ALERT_SET_NAME			Xəbərdarlıq adını daxil et
+
+ALERT_MIN				Minimum
+ALERT_MAX				Maksimum
+ALERT_COLOR				Rəng
+ALERT_LIMIT_ADD			Əlavə et
+ALERT_LIMIT_REMOVE		Sonuncunu sil
+ALERT_OVERLIMIT_ENABLE	Sensor son limitdədirsə gizli cihazı göstər
+
+ALERT_NOT_SET			Təyin edilməyib
+ALERT_EXISTS			Bu adda xəbərdarlıq artıq yaradılıb
+
+
+
+
+///// Sistem məlumatı genişlənmə tənzimləmələri //////////
+SYSINFO_EXT					Sistem məlumatı 2.0 genişlənməsi
+SYSINFO_EXT_DIALOG			Sistem məlumatı genişlənmə tənzimləmələri
+SYSINFO_EXT_GROUP			Avadanlıq işə salma seçimləri (proqramın yenidən başladılmasını tələb edir)
+SYSINFO_EXT_SMBUS_ENABLE	SMBus dəstəyini aktiv et
+SYSINFO_EXT_DRIVE_SCAN_DISABLE	Disklərin sensorlarını deaktiv et
+SYSINFO_EXT_IGNORE_DRIVE_NAME	Disklər üçün alternativ axtarış üsulu
+SYSINFO_EXT_ENABLE_IGPU		İnteqrasiya olunmuş GPU-nu aktiv et
+SYSINFO_EXT_WAKE_UP_GPU_EXT	Deaktiv edilmiş GPU-ları oyat
+SYSINFO_EXT_EC_DISABLE		Əlavə Kontroller dəstəyini deaktiv et
+SYSINFO_EXT_USE_ADL			Bəzi AMD GPU sensorlarını birbaşa giriş əvəzinə sürücüdən götür
+
+SYSINFO_EXT_GROUP2			Digər ümumi seçimlər
+SYSINFO_EXT_USE_MBYTES		GBytes əvəzinə MBytes göstər
+SYSINFO_EXT_STATISTICS_BUFFER_SIZE		Statistika bufer ölçüsü, dəq:san
+SYSINFO_EXT_STATISTICS_RESET_HOTKEY		Sistem məlumatı statistikasını sıfırlama qısayolu
+SYSINFO_EXT_SHOW_VIRTUAL_CORES	Virtual CPU nüvələrini göstər
+SYSINFO_EXT_COUNT_VIRTUAL_CORES	Virtual CPU nüvələrini nömrələndir
+
+SYSINFO_EXT_GROUP3		Ping sensorları üçün server siyahısı
+
+
+///// Sistem məlumatı ixracı ////// 
+SYSINFO_EXPORT				Sistem məlumatı ixracı...
+SYSINFO_EXPORT_DIALOG		Sistem məlumatı ixrac tənzimləmələri
+SYSINFO_EXPORT_RENDER_OPTIONS	Çizim seçimləri
+SYSINFO_EXPORT_FONT			Şrift
+SYSINFO_EXPORT_COLOR		Mətn rəngi
+SYSINFO_EXPORT_OUTLINE		Kontur
+SYSINFO_EXPORT_COLOR_BACK	Arxa rəng
+SYSINFO_EXPORT_PROPERTIES	Xüsusiyyətlər
+SYSINFO_EXPORT_PROP_NAME	Ad
+SYSINFO_EXPORT_PROP_VALUE	Dəyər
+SYSINFO_EXPORT_ADD			Xüsusiyyət əlavə et
+SYSINFO_EXPORT_REMOVE		Xüsusiyyəti sil
+SYSINFO_EXPORT_CHANGE_NAME	Adı dəyiş
+SYSINFO_EXPORT_CHANGE		Dəyəri dəyiş
+SYSINFO_EXPORT_RESET		Dəyəri sıfırla
+SYSINFO_EXPORT_RESET_ALL	Bütününü sıfırla
+SYSINFO_EXPORT_EMPTY_PROP	Boş xüsusiyyət adı
+SYSINFO_EXPORT_ALREADY_EXIST	Bu adda xüsusiyyət artıq mövcuddur
+SYSINFO_EXPORT_EXPORT_TO	İxrac et
+SYSINFO_EXPORT_EXPORT_DOIT	İxrac
+SYSINFO_EXPORT_TO_FILE		Yerli fayl

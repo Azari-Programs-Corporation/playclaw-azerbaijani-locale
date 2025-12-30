@@ -1,0 +1,19 @@
+
+
+///////// Şəkil örtük tənzimləmələri /////////
+
+IMAGE_OVERLAY					Şəkil
+
+IMAGE_OVERLAY_OPTIONS_DIALOG	Şəkil örtük seçimləri
+
+IMAGE_FILE_PATH					Şəkil faylının yolu
+IMAGE_WATCH_FOR_CHANGES			Şəkil faylındakı dəyişiklikləri izlə
+
+IMAGE_SIGHT_OVERLAY				Görüş nişanı
+SIGHT_SELECT					Görüş nişanı şəklini seç
+SIGHT_CUSTOM					Fərdi şəkil
+SIGHT_OFFSET					Ekran mərkəzindən ofset, X/Y
+SIGHT_OFFSET_RESET				Sıfırla
+SIGHT_PREVIEW					Şəklin önizləməsi
+SIGHT_COLOR_MASK				Rəng maskası
+SIGHT_SCALE						Şəklin miqyası, faizlə

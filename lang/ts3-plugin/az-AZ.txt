@@ -1,0 +1,51 @@
+//
+//
+//                Tərcümə Edilən Proqram : PlayClaw3
+//                Tərcümə Edən Şirkət: Azera Oyunlar Korporasiyası
+//                Tərcüməçi: Miryusif Rəhimov
+//                Elektron Poçt: miryusifrahimov@gmail.com & aok@gmail.com
+//                Veb Sayt: www.aok.az & www.eleqant.az
+//                Youtube Kanalı: www.youtube.com/aok.az & www.youtube.com/eleqant.az
+//                Facebook Səhifəsi: www.fb.com/aok.az & www.fb.com/eleqant.az
+//
+//                PlayClaw3 proqramı Azera Proqramlar Korporasiyası'nın 
+//                yaradıcısı Miryusif Rəhimov tərəfindən Azərbaycan Dili'nə tərcümə 
+//                edilmişdir. 
+//
+//                Bütün hüqüqlar qorunmuşdur...
+
+/////// TS3 örtük tənzimləmələri
+
+
+
+TS3_OVERLAY			Teamspeak 3
+TS3_OVERLAY_TITLE		Teamspeak 3 örtük tənzimləmələri
+TS3_RENDER_OPTIONS		Çizim seçimləri
+TS3_FONT			Şrift
+TS3_TEXT_OUTLINE		Mətn konturu
+TS3_LOGIN_COLOR			Daxil olma rəngi
+TS3_LOGOFF_COLOR		Çıxış rəngi
+TS3_SPEAK_COLOR			Danışma rəngi
+TS3_SILENCE_COLOR		Səssizlik rəngi
+TS3_WHISPER_COLOR		Pıçıltı rəngi
+TS3_MESSAGE_COLOR		Mesaj rəngi
+
+TS3_SPEC_OPTIONS		Xüsusi seçimlər
+TS3_SPEC_SHOW_SPEAKERS		Danışanları göstər
+TS3_SPEC_SHOW_SILENT		Səssiz istifadəçiləri göstər
+TS3_SPEC_SHOW_OFFLINE		Plugin bağlantı xətası mesajını göstər
+TS3_SPEC_SHOW_MESSAGES		Mesajları göstər
+TS3_PLUGIN_OFFLINE		Teamspeak 3 plugininə qoşulmaq mümkün deyil
+
+TS3_OVERLAY_VOICE		Teamspeak 3 səs
+TS3_OVERLAY_CHAT		Teamspeak 3 söhbət
+TS3_MSG_FROM_BOTTOM		Aşağıdan yuxarıya
+TS3_MSG_SHOW_TIME		Zaman nişanını göstər
+TS3_MSG_NEW_LINE		Mesajı yeni sətirdə göstər
+TS3_MSG_SHOW_DURATION		Mesajların göstərilmə müddəti
+TS3_MSG_LIFE_TIME		Mesajın ömrü
+TS3_MSG_TARGET_CLIENT		(Şəxsi)
+TS3_MSG_TARGET_SERVER		(Server)
+TS3_WHISPER_LIFE_TIME		Pıçıltının ömrü
+
+TS3_HOW_SETUP_PLUGIN		TS3 pluginini necə qurmaq olar

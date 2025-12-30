@@ -1,0 +1,8 @@
+
+MISC_LIMIT_FPS				Oyun içi FPS-i məhdudlaşdır
+MISC_LIMIT_FPS_NO			Məhdudiyyət yoxdur
+MISC_LIMIT_FPS_VALUE		Xüsusi dəyər
+MISC_LIMIT_FPS_SYNC			Cyber Sync (eksperimental)
+MISC_LIMIT_FPS_SYNC_LEAD	Öncül dəyər
+MISC_LIMIT_DRAW_SYNC		Ölçü çubuğunu çək
+MISC_LIMIT_FPS_SYNC_HOTKEYS	Öncül dəyəri real vaxtda dəyişmək üçün qısayol düymələri (yuxarı/aşağı)

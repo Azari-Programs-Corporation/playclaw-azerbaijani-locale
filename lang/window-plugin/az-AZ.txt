@@ -1,0 +1,4 @@
+WINDOW_OVERLAY				Pəncərə tutma
+WINDOW_OVERLAY_TITLE			Pəncərə tutma örtük tənzimləmələri
+
+WINDOW_SOURCE				Pəncərə mənbəyi

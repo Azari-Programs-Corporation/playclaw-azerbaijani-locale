@@ -1,0 +1,10 @@
+
+
+
+BROWSER_OVERLAY			Veb brauzer
+
+WEBBROWSER_OVERLAY_TITLE	Veb brauzer örtük seçimləri
+WEBBROWSER_URL			URL
+WEBBROWSER_CSS			Fərdi CSS üslubları
+
+WEBBROWSER_APPLY		Tətbiq et
